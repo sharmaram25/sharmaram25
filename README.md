@@ -1,149 +1,175 @@
-<h1 align="center">Hi, I'm Ram Sharma 👋</h1>
+<a href="https://portfolio-ram-sharma.netlify.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Ram Sharma, Software Engineer. Full-stack breadth. Systems depth.">
+  </picture>
+</a>
 
 <p align="center">
-  <b>Software Engineer</b> · Full-Stack · Systems · Cloud & DevOps · ML<br/>
-  <sub>I build software end to end: web and mobile apps, the services and databases behind them, and the infrastructure that keeps them running.</sub>
+  <br>
+  <a href="https://portfolio-ram-sharma.netlify.app"><b>Portfolio</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://drive.google.com/uc?export=download&id=1XFI19l6l0E4f9VftM8j9JFEDcbug1XV9"><b>Résumé</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/ram-sharma-20rs02/"><b>LinkedIn</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:sharmaram2504@gmail.com"><b>Email</b></a>
+  <br><br>
 </p>
 
-<p align="center">
-  <a href="https://portfolio-ram-sharma.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://drive.google.com/uc?export=download&id=1jOL_zfSc3BZE8RLKij257fS-ahURlqLy"><img src="https://img.shields.io/badge/Résumé-2E7D32?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
-  <a href="https://www.linkedin.com/in/ram-sharma-20rs02/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:sharmaram2504@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+I build software across the whole stack and go deepest on the systems underneath it. I learn those systems by writing them: a chess engine, an arcade runtime, an encrypted desktop that lives in a browser tab.
 
----
+I spend the most care on the decisions that are **expensive to undo**: data models, API boundaries, where state lives, and what happens when something fails.
 
-## 🧑‍💻 About
+Right now I'm a **Forward Deployed Engineer at Indira Securities**, building the automation behind capital-markets operations.
 
-I write web apps, native and cross-platform mobile apps, backend services and ML pipelines. I'm just as comfortable with what sits underneath: how the system is designed, how the data is modelled, and how it gets deployed and kept running.
+## Selected work
 
-I care most about the decisions that are **expensive to undo**: data models, API boundaries, where state lives, and what happens when something fails. Get those right and the rest of the code is easier to write, test and change.
+<a href="https://github.com/sharmaram25/AetherOS">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/aetheros-dark.svg">
+    <img align="right" width="380" src="assets/aetheros-light.svg" alt="A desktop window whose contents turn into ciphertext at the storage boundary">
+  </picture>
+</a>
 
-These days I'm a **Forward Deployed Engineer at Indira Securities**, building production automation for capital-markets operations. Before that I shipped real-time delivery apps at **Quickdoot** and took a platform to containerised CI/CD at **Posterity**, cutting deploy time by 60%.
+### AetherOS
 
-```text
-▸ Data model first         → the schema decides what the system can do later
-▸ Own it to production     → containerise it, pipeline it, keep it running
-▸ Smallest attack surface  → security designed in from day one, not bolted on
-▸ Keep the hot path free   → heavy work off the main thread, UI stays responsive
-```
+A private desktop that runs in a browser tab. Every file, note and setting is encrypted on your device before it reaches storage. Beneath the 19 built-in apps sit a window manager, a copy-on-write file system with version history, and a sandbox that checks permissions on every call.
 
-## 🚀 Featured Work
+`TypeScript` `React` `Zustand` `WebCrypto` `IndexedDB`
+
+**[Open it](https://aether-webos.netlify.app/)** &nbsp;·&nbsp; [Source](https://github.com/sharmaram25/AetherOS)
+
+<br clear="both">
+
+<a href="https://github.com/sharmaram25/Chess-App-Android">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/chess-dark.svg">
+    <img align="right" width="380" src="assets/chess-light.svg" alt="An alpha-beta search tree with the best line highlighted and pruned branches cut">
+  </picture>
+</a>
+
+### Ivory Chess
+
+An Android chess app with an engine I wrote from scratch: alpha-beta search, static exchange evaluation, late move reductions and a bitboard evaluation. The latest engine took 66.7% of the points in 60 games against its predecessor, a gain of about 120 Elo. It works entirely offline.
+
+`Kotlin` `Jetpack Compose` `Coroutines`
+
+**[Download](https://github.com/sharmaram25/Chess-App-Android/releases/latest)** &nbsp;·&nbsp; [Source](https://github.com/sharmaram25/Chess-App-Android)
+
+<br clear="both">
+
+<a href="https://github.com/sharmaram25/Arcadia">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/arcadia-dark.svg">
+    <img align="right" width="380" src="assets/arcadia-light.svg" alt="A pixel spaceship drawn in code above a synthesised square wave">
+  </picture>
+</a>
+
+### Arcadia
+
+29 original arcade games on a runtime of about 1,300 lines, with no game engine or library behind it. The simulation runs at a fixed 60 Hz. There are no sprite sheets and no audio files: every image is drawn, and every sound synthesised, in code.
+
+`TypeScript` `Canvas 2D` `Web Audio` `Next.js`
+
+**[Play it](https://arcadia-web-arcade.netlify.app/)** &nbsp;·&nbsp; [Source](https://github.com/sharmaram25/Arcadia)
+
+<br clear="both">
+
+<a href="https://github.com/sharmaram25/MySecurePass">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mysecurepass-dark.svg">
+    <img align="right" width="380" src="assets/mysecurepass-light.svg" alt="A vault sealed in turn by Argon2id, AES-256-GCM and the Android Keystore">
+  </picture>
+</a>
+
+### MySecurePass
+
+A password manager and passkey provider for Android that can't go online. It never asks for the internet permission, and CI rejects any build that adds it. A key held in the Android Keystore ties the vault to one phone, so a copied file is useless anywhere else.
+
+`Kotlin` `Jetpack Compose` `Argon2id` `AES-256-GCM` `WebAuthn`
+
+**[Download](https://github.com/sharmaram25/MySecurePass/raw/main/MySecurePass.apk)** &nbsp;·&nbsp; [Source](https://github.com/sharmaram25/MySecurePass)
+
+<br clear="both">
+
+<a href="https://gitfront.io/r/sharmaram25/3kQ2vYqbHaDP/Major-Project/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/student-success-dark.svg">
+    <img align="right" width="380" src="assets/student-success-light.svg" alt="94.78% accuracy struck out, replaced by 0.941 ROC-AUC on students the model never trained on">
+  </picture>
+</a>
+
+### Student Success Intelligence
+
+Flags students at risk of dropping out, and shows why, while there is still time to help. An early version scored 94.78% accuracy. I traced that to label leakage, withdrew the number and rebuilt the evaluation. The rebuilt model reaches 0.941 ROC-AUC by the end of semester two.
+
+`Python` `XGBoost` `TreeSHAP` `FastAPI` `React`
+
+**[Source and model card](https://gitfront.io/r/sharmaram25/3kQ2vYqbHaDP/Major-Project/)**
+
+<br clear="both">
+
+<a href="https://github.com/sharmaram25/BuildIt-Portfolio-Builder">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/buildit-dark.svg">
+    <img align="right" width="380" src="assets/buildit-light.svg" alt="One structured document feeding both a website and a résumé">
+  </picture>
+</a>
+
+### BuildIt
+
+Write your career once and get a website and a résumé that stay in sync. There is no backend, it works offline, and each site exports as a single HTML file. Pick any accent colour you like: 24,480 automated checks confirm the text stays readable at WCAG AA.
+
+`React` `Vite` `IndexedDB` `Service Worker`
+
+**[Open it](https://buildit-portfolio-builder.netlify.app/)** &nbsp;·&nbsp; [Source](https://github.com/sharmaram25/BuildIt-Portfolio-Builder)
+
+<br clear="both">
+
+### Also built
+
+- **[Vault](https://github.com/sharmaram25/Vault--Secure-Storage)**: Windows password vault that encrypts every save with two ciphers and can bind the file to one PC's TPM. `C#` `.NET` `libsodium`
+- **[Note-Craft](https://github.com/sharmaram25/Note-Craft)**: offline Markdown notes with full-text search and plain-language reminders, in a 3.4 MB APK. `Kotlin` `Room + FTS4`
+- **[Classic Snake](https://github.com/sharmaram25/Snake-Game-C-language-)**: native Windows game with a batched renderer that needs about 20 draw calls a frame. `C++17` `SDL2`
+- **[ML JobFit](https://github.com/sharmaram25/ML-JobFit)**: matches a résumé against roles learned from 1.3 million job postings, and shows the skill gaps. `Python` `Streamlit`
+- **[DataViz](https://github.com/sharmaram25/DataViz)**: cleans, tests and charts a dataset without code, then exports the steps as a pandas script. `Python` `DuckDB` `Plotly`
+- **[The Multiverse](https://the-multiverse.netlify.app/)**: website-planning workspace with a brief, sitemap, page builder and design tokens. `Next.js` `Three.js`
+- **[EduBuddy](https://github.com/sharmaram25/Edu-Buddy)**: offline student planner for classes, attendance, deadlines and money. `Kotlin` `Room`
+- **[The Watchlist](https://project-watchlist.netlify.app/)**: film discovery by mood, with a charades game for the evening. `React` `TMDB`
+- **[The Writer's Archive](https://github.com/sharmaram25/The-Writers-Archive)**: publishing platform for Hindi and Urdu poetry, with an editor's studio behind it. `React` `Postgres`
+
+## Experience
+
+**Indira Securities** · Forward Deployed Engineer · *Sep 2026 – present*<br>
+Took exchange-file uploads and data backups from manual work to production automation. I map how departments run, build the automation that follows, and train the people who use it.
+
+**Quickdoot** · Junior Developer · *Jan – Apr 2026*<br>
+Shipped React Native apps for the customers and riders of a two-sided delivery platform.
+
+**Posterity** · Operations Automation Intern · *Jun – Sep 2025*<br>
+Containerised a Rails platform and built its CI/CD pipeline on DigitalOcean, cutting deploy time by 60%.
+
+## How I work
+
+- **Data model first.** The schema decides what the system can do later.
+- **Own it to production.** Package it, automate the release, and keep it running.
+- **Design security in.** The safest permission is the one never requested.
+- **Keep the interface responsive.** Heavy work stays off the main thread.
+
+## Tools
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🖥️ [AetherOS](https://github.com/sharmaram25/AetherOS)
-An operating-system shell that runs in the browser, with a physics-based window manager, a virtual file system persisted to IndexedDB, and Web Workers that keep heavy compute off the UI thread.
-<br/><sub>`TypeScript` `React` `Zustand` `IndexedDB` `Web Workers`</sub>
-<br/>[**Live demo →**](https://aether-webos.netlify.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### 🕹️ [Arcadia](https://github.com/sharmaram25/Arcadia)
-A game engine written from scratch with no Unity and no Unreal. An entity-component-system core, Canvas 2D rendering and Web Audio sound power **12 original games**.
-<br/><sub>`ECS` `TypeScript` `Canvas 2D` `Web Audio` `Next.js`</sub>
-<br/>[**Play it →**](https://arcadia-web-arcade.netlify.app/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎓 [Student Success Prediction](https://gitfront.io/r/sharmaram25/qBHgB8ruP87M/Student-Success-Dropout-Prediction-System/)
-An end-to-end ML system that predicts student dropout risk with **94.78% accuracy**. Three datasets are unified into one schema, an XGBoost ensemble trains on CUDA GPUs, and FastAPI serves a React dashboard.
-<br/><sub>`Python` `XGBoost` `CUDA` `FastAPI` `React`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 [MySecurePass](https://github.com/sharmaram25/MySecurePass)
-An offline Android password manager built around its threat model: **no network permission**, Argon2id key derivation, and AES-256-GCM bound to the Android Keystore, plus TOTP 2FA and system Autofill.
-<br/><sub>`Kotlin` `Argon2id` `AES-256-GCM` `Keystore` `Compose`</sub>
-<br/>[**Download APK →**](https://github.com/sharmaram25/MySecurePass/blob/main/MySecurePass-2.2.0.apk?raw=true)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📝 [Note-Craft](https://github.com/sharmaram25/Note-Craft)
-An offline-first notes app with a Room + FTS4 full-text index, live Markdown, `[[note links]]` and #tags, a biometric lock, and reminders parsed from plain language. **3.4 MB APK, no internet permission.**
-<br/><sub>`Kotlin` `Room + FTS4` `Compose` `BiometricPrompt`</sub>
-<br/>[**Download APK →**](https://github.com/sharmaram25/Note-Craft/blob/main/NoteCraft-v3.0.0.apk?raw=true)
-
-</td>
-<td width="50%" valign="top">
-
-### 📚 [EduBuddy](https://github.com/sharmaram25/Edu-Buddy)
-A private student planner in native Kotlin: timetable, attendance maths, deadlines, a ₹ budget, a focus timer and a home-screen widget. No account, no network.
-<br/><sub>`Kotlin` `Room` `DataStore` `AlarmManager` `Glance`</sub>
-<br/>[**Download APK →**](https://github.com/sharmaram25/Edu-Buddy/blob/main/EduBuddy-1.1.0.apk?raw=true)
-
-</td>
-</tr>
+  <tr><td><b>Interface</b></td><td>TypeScript, React, Next.js, React Native, Kotlin, Jetpack Compose, Tailwind CSS, Three.js</td></tr>
+  <tr><td><b>Services</b></td><td>Python, FastAPI, Django, Node.js, Express, Ruby on Rails, C#, .NET, Spring Boot</td></tr>
+  <tr><td><b>Data</b></td><td>PostgreSQL, MySQL, MongoDB, SQLite, IndexedDB, Supabase, Firebase</td></tr>
+  <tr><td><b>Infrastructure</b></td><td>Docker, GitHub Actions, Apache Airflow, AWS, DigitalOcean, Linux</td></tr>
+  <tr><td><b>Systems and security</b></td><td>C++, SDL2, Argon2id, AES-256-GCM, OAuth2, role-based access control</td></tr>
+  <tr><td><b>Machine learning</b></td><td>XGBoost, scikit-learn, TensorFlow, pandas, CUDA</td></tr>
 </table>
 
-<details>
-<summary><b>More projects</b></summary>
-<br/>
+## Have something hard to build?
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Vault Storage](https://github.com/sharmaram25/Vault--Secure-Storage) | A secrets vault for passwords and API keys, encrypted at rest | C# · .NET 8 · AES-256 |
-| [The Multiverse](https://github.com/sharmaram25/The-Multiverse) · [demo](https://the-multiverse.netlify.app/) | A playground where teams can plan product, startup and agency sites before building them | Next.js · React 19 · Three.js · Zustand |
-| [Writer's Archive](https://github.com/sharmaram25/The-Writers-Archive) · [demo](https://writers-archive.netlify.app/) | A poetry publishing platform with a curation admin panel | Full stack · Database |
-| [ML JobFit](https://github.com/sharmaram25/ML-JobFit) · [demo](https://ml-jobfit.streamlit.app/) | Résumé parsing plus ensemble models that predict best-fit roles | Python · Streamlit · ML |
-| [DataViz](https://github.com/sharmaram25/DataViz) · [demo](https://eda-dataviz.streamlit.app/) | Automated exploratory data analysis: upload data, get charts and stats instantly | Python · Pandas · Plotly |
-| [Classic Snake](https://github.com/sharmaram25/Snake-Game-C-language-) | A native Windows game with its own loop and hardware-accelerated rendering | C++ · SDL2 |
-| [Timeless Moments](https://github.com/sharmaram25/Timeless-moments) · [demo](https://timeless-moments.netlify.app/) | A cinematic archive for personal memories | React · TypeScript · Framer Motion |
-| [The Watchlist](https://github.com/sharmaram25/The-Watchlist) · [demo](https://project-watchlist.netlify.app/) | Movie discovery on TMDB, plus a charades game generated from the films | React · TMDB API |
+I'm open to software engineering roles in backend, full-stack, systems and applied ML. Write to me at **[sharmaram2504@gmail.com](mailto:sharmaram2504@gmail.com)**.
 
-</details>
-
-## 🛠️ Stack
-
-**Frontend & Mobile**
-<br/><img src="https://skillicons.dev/icons?i=ts,react,nextjs,kotlin,androidstudio,tailwind,threejs" alt="Frontend & Mobile"/>
-
-**Backend & APIs**
-<br/><img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,django,rails,cs,dotnet,spring" alt="Backend"/>
-
-**Databases**
-<br/><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,supabase,firebase" alt="Databases"/>
-
-**Cloud & DevOps**
-<br/><img src="https://skillicons.dev/icons?i=docker,aws,linux,bash,git,githubactions,vercel,netlify,gradle,vite" alt="DevOps"/>
-<img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white" alt="DigitalOcean"/>
-<img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow"/>
-
-**Systems · Security · ML**
-<br/><img src="https://skillicons.dev/icons?i=cpp,tensorflow,sklearn" alt="Systems & ML"/>
-<img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA"/>
-<img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" alt="XGBoost"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/SDL2-1C4A7A?style=flat-square" alt="SDL2"/>
-<img src="https://img.shields.io/badge/AES--256--GCM-333?style=flat-square&logo=letsencrypt&logoColor=white" alt="AES-256-GCM"/>
-<img src="https://img.shields.io/badge/Argon2id-333?style=flat-square&logo=keepassxc&logoColor=white" alt="Argon2id"/>
-<img src="https://img.shields.io/badge/OAuth2%20·%20RBAC-333?style=flat-square&logo=auth0&logoColor=white" alt="OAuth2 RBAC"/>
-
-## 📊 GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sharmaram25&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharmaram25&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages"/>
-</p>
-
----
-
-<p align="center">
-  Away from the keyboard I write and take photographs. Both come down to paying attention to people, which is most of what good software needs too.
-</p>
-
-<p align="center">
-  <b>Open to software engineering roles in backend, full-stack, systems and applied ML.</b><br/>
-  <a href="mailto:sharmaram2504@gmail.com">sharmaram2504@gmail.com</a>
-</p>
+Away from the keyboard I write and take photographs. Both are practice in paying attention to people, and good software needs the same.
