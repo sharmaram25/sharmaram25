@@ -9,7 +9,7 @@
   <br>
   <a href="https://portfolio-ram-sharma.netlify.app"><b>Portfolio</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://drive.google.com/uc?export=download&id=1XFI19l6l0E4f9VftM8j9JFEDcbug1XV9"><b>Résumé</b></a>
+  <a href="https://drive.google.com/uc?export=download&id=1eqQsJ0T6aGdLDH_W2ls8vCMuofftte2c"><b>Résumé</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/ram-sharma-20rs02/"><b>LinkedIn</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
