@@ -25,23 +25,6 @@ Right now I'm a **Forward Deployed Engineer at Indira Securities**, building the
 
 ## Selected work
 
-<a href="https://github.com/sharmaram25/AetherOS">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/aetheros-dark.svg">
-    <img align="right" width="380" src="assets/aetheros-light.svg" alt="A desktop window whose contents turn into ciphertext at the storage boundary">
-  </picture>
-</a>
-
-### AetherOS
-
-A private desktop that runs in a browser tab. Every file, note and setting is encrypted on your device before it reaches storage. Beneath the 19 built-in apps sit a window manager, a copy-on-write file system with version history, and a sandbox that checks permissions on every call.
-
-`TypeScript` `React` `Zustand` `WebCrypto` `IndexedDB`
-
-**[Open it](https://aether-webos.netlify.app/)** &nbsp;·&nbsp; [Source](https://github.com/sharmaram25/AetherOS)
-
-<br clear="both">
-
 <a href="https://github.com/sharmaram25/Chess-App-Android">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/chess-dark.svg">
@@ -59,20 +42,20 @@ An Android chess app with an engine I wrote from scratch: alpha-beta search, sta
 
 <br clear="both">
 
-<a href="https://github.com/sharmaram25/Arcadia">
+<a href="https://gitfront.io/r/sharmaram25/3kQ2vYqbHaDP/Major-Project/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/arcadia-dark.svg">
-    <img align="right" width="380" src="assets/arcadia-light.svg" alt="A pixel spaceship drawn in code above a synthesised square wave">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/student-success-dark.svg">
+    <img align="right" width="380" src="assets/student-success-light.svg" alt="94.78% accuracy struck out, replaced by 0.941 ROC-AUC on students the model never trained on">
   </picture>
 </a>
 
-### Arcadia
+### Student Success Intelligence
 
-29 original arcade games on a runtime of about 1,300 lines, with no game engine or library behind it. The simulation runs at a fixed 60 Hz. There are no sprite sheets and no audio files: every image is drawn, and every sound synthesised, in code.
+Flags students at risk of dropping out, and shows why, while there is still time to help. An early version scored 94.78% accuracy. I traced that to label leakage, withdrew the number and rebuilt the evaluation. The rebuilt model reaches 0.941 ROC-AUC by the end of semester two.
 
-`TypeScript` `Canvas 2D` `Web Audio` `Next.js`
+`Python` `XGBoost` `TreeSHAP` `FastAPI` `React`
 
-**[Play it](https://arcadia-web-arcade.netlify.app/)** &nbsp;·&nbsp; [Source](https://github.com/sharmaram25/Arcadia)
+**[Source and model card](https://gitfront.io/r/sharmaram25/3kQ2vYqbHaDP/Major-Project/)**
 
 <br clear="both">
 
@@ -93,20 +76,37 @@ A password manager and passkey provider for Android that can't go online. It nev
 
 <br clear="both">
 
-<a href="https://gitfront.io/r/sharmaram25/3kQ2vYqbHaDP/Major-Project/">
+<a href="https://github.com/sharmaram25/AetherOS">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/student-success-dark.svg">
-    <img align="right" width="380" src="assets/student-success-light.svg" alt="94.78% accuracy struck out, replaced by 0.941 ROC-AUC on students the model never trained on">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/aetheros-dark.svg">
+    <img align="right" width="380" src="assets/aetheros-light.svg" alt="A desktop window whose contents turn into ciphertext at the storage boundary">
   </picture>
 </a>
 
-### Student Success Intelligence
+### AetherOS
 
-Flags students at risk of dropping out, and shows why, while there is still time to help. An early version scored 94.78% accuracy. I traced that to label leakage, withdrew the number and rebuilt the evaluation. The rebuilt model reaches 0.941 ROC-AUC by the end of semester two.
+A private desktop that runs in a browser tab. Every file, note and setting is encrypted on your device before it reaches storage. Beneath the 19 built-in apps sit a window manager, a copy-on-write file system with version history, and a sandbox that checks permissions on every call.
 
-`Python` `XGBoost` `TreeSHAP` `FastAPI` `React`
+`TypeScript` `React` `Zustand` `WebCrypto` `IndexedDB`
 
-**[Source and model card](https://gitfront.io/r/sharmaram25/3kQ2vYqbHaDP/Major-Project/)**
+**[Open it](https://aether-webos.netlify.app/)** &nbsp;·&nbsp; [Source](https://github.com/sharmaram25/AetherOS)
+
+<br clear="both">
+
+<a href="https://github.com/sharmaram25/Arcadia">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/arcadia-dark.svg">
+    <img align="right" width="380" src="assets/arcadia-light.svg" alt="A pixel spaceship drawn in code above a synthesised square wave">
+  </picture>
+</a>
+
+### Arcadia
+
+29 original arcade games on a runtime of about 1,300 lines, with no game engine or library behind it. The simulation runs at a fixed 60 Hz. There are no sprite sheets and no audio files: every image is drawn, and every sound synthesised, in code.
+
+`TypeScript` `Canvas 2D` `Web Audio` `Next.js`
+
+**[Play it](https://arcadia-web-arcade.netlify.app/)** &nbsp;·&nbsp; [Source](https://github.com/sharmaram25/Arcadia)
 
 <br clear="both">
 
@@ -130,25 +130,32 @@ Write your career once and get a website and a résumé that stay in sync. There
 ### Also built
 
 - **[Vault](https://github.com/sharmaram25/Vault--Secure-Storage)**: Windows password vault that encrypts every save with two ciphers and can bind the file to one PC's TPM. `C#` `.NET` `libsodium`
-- **[Note-Craft](https://github.com/sharmaram25/Note-Craft)**: offline Markdown notes with full-text search and plain-language reminders, in a 3.4 MB APK. `Kotlin` `Room + FTS4`
+- **[The Writer's Archive](https://writers-archive.netlify.app/)**: publishing platform for Hindi and Urdu poetry, with an editor's studio behind it and access enforced by Postgres row-level security. `React` `Supabase` `Postgres`
 - **[Classic Snake](https://github.com/sharmaram25/Snake-Game-C-language-)**: native Windows game with a batched renderer that needs about 20 draw calls a frame. `C++17` `SDL2`
-- **[ML JobFit](https://github.com/sharmaram25/ML-JobFit)**: matches a résumé against roles learned from 1.3 million job postings, and shows the skill gaps. `Python` `Streamlit`
-- **[DataViz](https://github.com/sharmaram25/DataViz)**: cleans, tests and charts a dataset without code, then exports the steps as a pandas script. `Python` `DuckDB` `Plotly`
+- **[JobFit](https://ml-jobfit.streamlit.app/)**: matches a résumé against 2,942 roles learned from 1.3 million job postings, and shows the skill gaps. The right role is in its top five for 68.5% of held-out postings. `Python` `SciPy` `Streamlit`
 - **[The Multiverse](https://the-multiverse.netlify.app/)**: website-planning workspace with a brief, sitemap, page builder and design tokens. `Next.js` `Three.js`
+- **[Note-Craft](https://github.com/sharmaram25/Note-Craft)**: offline Markdown notes with full-text search and plain-language reminders, in a 3.4 MB APK. `Kotlin` `Room + FTS4`
 - **[EduBuddy](https://github.com/sharmaram25/Edu-Buddy)**: offline student planner for classes, attendance, deadlines and money. `Kotlin` `Room`
 - **[The Watchlist](https://project-watchlist.netlify.app/)**: film discovery by mood, with a charades game for the evening. `React` `TMDB`
-- **[The Writer's Archive](https://github.com/sharmaram25/The-Writers-Archive)**: publishing platform for Hindi and Urdu poetry, with an editor's studio behind it. `React` `Postgres`
+- **[BrightSide](https://bright-side.netlify.app/)**: installable weather app that opens offline, under a sky drawn in code. `React` `TypeScript` `Canvas 2D`
+- **[DataViz](https://github.com/sharmaram25/DataViz)**: cleans, tests and charts a dataset without code, then exports the steps as a pandas script. `Python` `DuckDB` `Plotly`
 
 ## Experience
 
 **Indira Securities** · Forward Deployed Engineer · *Sep 2026 – present*<br>
-Took exchange-file uploads and data backups from manual work to production automation. I map how departments run, build the automation that follows, and train the people who use it.
+Took exchange-file uploads and data backups from manual work to production pipelines in Python and Apache Airflow. I map how departments run, build the automation that follows, and train the people who use it.
 
 **Quickdoot** · Junior Developer · *Jan – Apr 2026*<br>
 Shipped React Native apps for the customers and riders of a two-sided delivery platform.
 
 **Posterity** · Operations Automation Intern · *Jun – Sep 2025*<br>
 Containerised a Rails platform and built its CI/CD pipeline on DigitalOcean, cutting deploy time by 60%.
+
+## Recognition
+
+- **Winner, Internal Smart India Hackathon 2024**, leading a team of six.
+- **Published:** *Generative AI for Healthcare: Applications, Challenges, and Ethical Considerations*, IJSREM, December 2024.
+- **President, CODICIAN Tech Club** (2024–26): more than 15 events for over 200 members.
 
 ## How I work
 
@@ -160,12 +167,14 @@ Containerised a Rails platform and built its CI/CD pipeline on DigitalOcean, cut
 ## Tools
 
 <table>
-  <tr><td><b>Interface</b></td><td>TypeScript, React, Next.js, React Native, Kotlin, Jetpack Compose, Tailwind CSS, Three.js</td></tr>
+  <tr><td><b>Interface</b></td><td>TypeScript, React, Next.js, React Native, Kotlin, Jetpack Compose, Tailwind CSS, Three.js, PWAs</td></tr>
   <tr><td><b>Services</b></td><td>Python, FastAPI, Django, Node.js, Express, Ruby on Rails, C#, .NET, Spring Boot</td></tr>
   <tr><td><b>Data</b></td><td>PostgreSQL, MySQL, MongoDB, SQLite, IndexedDB, Supabase, Firebase</td></tr>
-  <tr><td><b>Infrastructure</b></td><td>Docker, GitHub Actions, Apache Airflow, AWS, DigitalOcean, Linux</td></tr>
-  <tr><td><b>Systems and security</b></td><td>C++, SDL2, Argon2id, AES-256-GCM, OAuth2, role-based access control</td></tr>
-  <tr><td><b>Machine learning</b></td><td>XGBoost, scikit-learn, TensorFlow, pandas, CUDA</td></tr>
+  <tr><td><b>Automation</b></td><td>Apache Airflow, Power Automate, Copilot Studio, pandas</td></tr>
+  <tr><td><b>Infrastructure</b></td><td>Docker, GitHub Actions, Nginx, AWS, DigitalOcean, Linux</td></tr>
+  <tr><td><b>Testing</b></td><td>Vitest, JUnit, Robolectric, xUnit, pytest</td></tr>
+  <tr><td><b>Systems and security</b></td><td>C++, SDL2, Argon2id, AES-256-GCM, libsodium, TPM 2.0, passkeys (WebAuthn), OAuth2, row-level security</td></tr>
+  <tr><td><b>Machine learning</b></td><td>XGBoost, TreeSHAP, scikit-learn, TensorFlow, CUDA, on-device LLMs</td></tr>
 </table>
 
 ## Have something hard to build?
