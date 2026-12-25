@@ -179,6 +179,6 @@ Built and shipped AlumniPulse, the company's alumni portal, in Next.js and MySQL
 
 ## Have something hard to build?
 
-I'm open to software engineering roles in backend, full-stack, systems and applied ML. Write to me at **[sharmaram2504@gmail.com](mailto:sharmaram2504@gmail.com)**.
+Write to me at **[sharmaram2504@gmail.com](mailto:sharmaram2504@gmail.com)**.
 
 Away from the keyboard I write and take photographs. Both are practice in paying attention to people, and good software needs the same.
