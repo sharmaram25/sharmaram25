@@ -149,7 +149,7 @@ Took exchange-file uploads and data backups from manual work to production pipel
 Shipped React Native apps for the customers and riders of a two-sided delivery platform.
 
 **Posterity** · Operations Automation Intern · *Jun – Sep 2025*<br>
-Built and shipped AlumniPulse, the company's alumni portal, in Next.js and MySQL. Its CI/CD pipeline on DigitalOcean cut deploy time by 60%. Also automated a business step in the company's older Ruby on Rails system.
+Built and shipped AlumniPulse, the company's alumni portal, in Next.js and MySQL. Its CI/CD pipeline on DigitalOcean cut deploy time by 60%. Also automated client meeting scheduling in the company's Ruby on Rails system, from the first message and NLP-read replies to the booked meeting.
 
 ## Recognition
 
