@@ -85,9 +85,9 @@ A password manager and passkey provider for Android that can't go online. It nev
 
 ### AetherOS
 
-A private desktop that runs in a browser tab. Every file, note and setting is encrypted on your device before it reaches storage. Beneath the 19 built-in apps sit a window manager, a copy-on-write file system with version history, and a sandbox that checks permissions on every call.
+A private desktop that runs in a browser tab. Every file and note is encrypted on your device before it reaches storage, and its assistant can run a language model on your own GPU, so prompts never leave the browser. Beneath the 19 built-in apps sit a window manager, a copy-on-write file system with version history, and a sandbox that checks permissions on every call.
 
-`TypeScript` `React` `Zustand` `WebCrypto` `IndexedDB`
+`TypeScript` `React` `Zustand` `WebCrypto` `WebGPU` `IndexedDB`
 
 **[Open it](https://aether-webos.netlify.app/)** &nbsp;·&nbsp; [Source](https://github.com/sharmaram25/AetherOS)
 
