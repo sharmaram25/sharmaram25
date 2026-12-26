@@ -17,13 +17,30 @@
   <br><br>
 </p>
 
-I build software across the whole stack and go deepest on the systems underneath it. I learn those systems by writing them: a chess engine, an arcade runtime, an encrypted desktop that lives in a browser tab.
+I build software across the whole stack and go deepest on the systems underneath it. I learn those systems by writing them: a stock exchange, a chess engine, an arcade runtime, an encrypted desktop that lives in a browser tab.
 
 I spend the most care on the decisions that are **expensive to undo**: data models, API boundaries, where state lives, and what happens when something fails.
 
 Right now I'm a **Forward Deployed Engineer at Indira Securities**, building the automation behind capital-markets operations.
 
 ## Selected work
+
+<a href="https://github.com/sharmaram25/Stock-Exchange">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/exchange-dark.svg">
+    <img align="right" width="380" src="assets/exchange-light.svg" alt="Three machines keep the same log. The leader is killed and another takes over with every order">
+  </picture>
+</a>
+
+### Replay Exchange
+
+A simulated stock exchange that keeps every order it has answered, even when the machine running it dies. I wrote the matching engine, the write-ahead log, the Raft consensus and the FIX 4.4 gateway without a library for any of them. Its failure simulator crashed 8,000 random clusters more than 120,000 times in one run and lost no answered order.
+
+`Java` `Spring Boot` `PostgreSQL` `React` `TypeScript`
+
+**[Crash it yourself](https://sharmaram25.github.io/Stock-Exchange/)** &nbsp;·&nbsp; [Source](https://github.com/sharmaram25/Stock-Exchange)
+
+<br clear="both">
 
 <a href="https://github.com/sharmaram25/Chess-App-Android">
   <picture>
@@ -168,12 +185,12 @@ Built and shipped AlumniPulse, the company's alumni portal, in Next.js and MySQL
 
 <table>
   <tr><td><b>Interface</b></td><td>TypeScript, React, Next.js, React Native, Kotlin, Jetpack Compose, Tailwind CSS, Three.js, PWAs</td></tr>
-  <tr><td><b>Services</b></td><td>Python, FastAPI, Django, Node.js, Express, Ruby on Rails, C#, .NET, Spring Boot</td></tr>
+  <tr><td><b>Services</b></td><td>Python, FastAPI, Django, Node.js, Express, Ruby on Rails, C#, .NET, Java, Spring Boot, WebSockets, FIX</td></tr>
   <tr><td><b>Data</b></td><td>PostgreSQL, MySQL, MongoDB, SQLite, IndexedDB, Supabase, Firebase</td></tr>
   <tr><td><b>Automation</b></td><td>Apache Airflow, Power Automate, Copilot Studio, pandas</td></tr>
-  <tr><td><b>Infrastructure</b></td><td>Docker, GitHub Actions, Nginx, AWS, DigitalOcean, Linux</td></tr>
-  <tr><td><b>Testing</b></td><td>Vitest, JUnit, Robolectric, xUnit, pytest</td></tr>
-  <tr><td><b>Systems and security</b></td><td>C++, SDL2, Argon2id, AES-256-GCM, libsodium, TPM 2.0, passkeys (WebAuthn), OAuth2, row-level security</td></tr>
+  <tr><td><b>Infrastructure</b></td><td>Docker, GitHub Actions, Nginx, Prometheus, Grafana, AWS, DigitalOcean, Linux</td></tr>
+  <tr><td><b>Testing</b></td><td>Vitest, Playwright, JUnit, jqwik, Robolectric, xUnit, pytest</td></tr>
+  <tr><td><b>Systems and security</b></td><td>C++, SDL2, Raft, write-ahead logging, Argon2id, AES-256-GCM, libsodium, TPM 2.0, passkeys (WebAuthn), OAuth2, row-level security</td></tr>
   <tr><td><b>Machine learning</b></td><td>XGBoost, TreeSHAP, scikit-learn, TensorFlow, CUDA, on-device LLMs</td></tr>
 </table>
 
